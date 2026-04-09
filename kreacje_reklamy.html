@@ -1,0 +1,804 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kreacje reklamowe</title>
+<link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,500;0,700;1,400;1,700&family=Kalam:wght@400;700&family=Inter:wght@400;700;900&display=swap" rel="stylesheet">
+<style>
+:root {
+  --paper:   #F5F0E8;
+  --paper2:  #EDE7D9;
+  --ink:     #1E1A14;
+  --ink2:    #4A4035;
+  --faded:   #9A8F82;
+  --red:     #C1321F;
+  --rule:    rgba(180,160,130,0.35);
+  --line-h:  36px;
+}
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body {
+  background: #1a1612;
+  padding: 48px 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 72px;
+  align-items: center;
+}
+.section-title {
+  color: rgba(255,255,255,0.3);
+  font-family: 'Inter', sans-serif;
+  font-size: 11px;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  margin-bottom: 20px;
+  text-align: center;
+}
+.ad-group {
+  display: flex;
+  gap: 28px;
+  align-items: flex-start;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+.ad-label {
+  color: rgba(255,255,255,0.2);
+  font-family: 'Inter', sans-serif;
+  font-size: 10px;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  margin-bottom: 8px;
+  text-align: center;
+}
+
+/* ================================================================
+   WARIACJA 1 — MINIMALISTYCZNA
+   Biała. Tylko typografia. Jedno zdanie które boli.
+================================================================ */
+
+.v1-sq {
+  width: 500px;
+  height: 500px;
+  background: var(--paper);
+  background-image: repeating-linear-gradient(
+    to bottom,
+    transparent 0px,
+    transparent calc(var(--line-h) - 1px),
+    var(--rule) calc(var(--line-h) - 1px),
+    var(--rule) var(--line-h)
+  );
+  background-size: 100% var(--line-h);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 52px 52px 52px 72px;
+  position: relative;
+  overflow: hidden;
+  flex-shrink: 0;
+}
+
+.v1-sq::after {
+  content: '';
+  position: absolute;
+  top: 0; bottom: 0; left: 52px;
+  width: 2px;
+  background: rgba(200,80,60,0.3);
+  pointer-events: none;
+}
+
+.v1-sq .top-line {
+  width: 40px;
+  height: 3px;
+  background: var(--red);
+}
+
+.v1-sq .main-text {
+  font-family: 'Lora', serif;
+  font-size: 48px;
+  font-weight: 700;
+  line-height: 1.08;
+  color: var(--ink);
+  letter-spacing: -0.03em;
+}
+
+.v1-sq .main-text .red { color: var(--red); }
+
+.v1-sq .bottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+}
+
+.v1-sq .sub {
+  font-family: 'Inter', sans-serif;
+  font-size: 14px;
+  color: var(--ink2);
+  line-height: 1.5;
+  max-width: 220px;
+}
+
+.v1-sq .cta-block {
+  text-align: right;
+}
+
+.v1-sq .cta {
+  background: var(--ink);
+  color: #fff;
+  font-family: 'Inter', sans-serif;
+  font-size: 13px;
+  font-weight: 700;
+  padding: 11px 22px;
+  display: inline-block;
+  letter-spacing: 0.03em;
+}
+
+.v1-sq .price {
+  font-family: 'Inter', sans-serif;
+  font-size: 12px;
+  color: var(--faded);
+  margin-top: 6px;
+}
+
+/* Story v1 */
+.v1-st {
+  width: 280px;
+  height: 498px;
+  background: var(--paper);
+  background-image: repeating-linear-gradient(
+    to bottom,
+    transparent 0px,
+    transparent calc(var(--line-h) - 1px),
+    var(--rule) calc(var(--line-h) - 1px),
+    var(--rule) var(--line-h)
+  );
+  background-size: 100% var(--line-h);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 44px 36px 44px 52px;
+  position: relative;
+  flex-shrink: 0;
+}
+
+.v1-st::after {
+  content: '';
+  position: absolute;
+  top: 0; bottom: 0; left: 36px;
+  width: 2px;
+  background: rgba(200,80,60,0.3);
+  pointer-events: none;
+}
+
+.v1-st .top-line {
+  width: 32px;
+  height: 3px;
+  background: var(--red);
+}
+
+.v1-st .main-text {
+  font-family: 'Lora', serif;
+  font-size: 36px;
+  font-weight: 700;
+  line-height: 1.08;
+  color: var(--ink);
+  letter-spacing: -0.03em;
+}
+
+.v1-st .main-text .red { color: var(--red); }
+
+.v1-st .sub {
+  font-family: 'Inter', sans-serif;
+  font-size: 13px;
+  color: var(--ink2);
+  line-height: 1.55;
+}
+
+.v1-st .cta {
+  background: var(--ink);
+  color: #fff;
+  font-family: 'Inter', sans-serif;
+  font-size: 14px;
+  font-weight: 700;
+  padding: 14px;
+  text-align: center;
+  letter-spacing: 0.03em;
+}
+
+.v1-st .price {
+  font-family: 'Inter', sans-serif;
+  font-size: 11px;
+  color: var(--faded);
+  text-align: center;
+  margin-top: 6px;
+}
+
+
+/* ================================================================
+   WARIACJA 2 — BRUTALISTYCZNA
+   Czarno-żółta. Bebas Neue. Jak plakat ostrzegawczy.
+================================================================ */
+
+.v2-sq {
+  width: 500px;
+  height: 500px;
+  background: var(--paper2);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 0;
+  overflow: hidden;
+  flex-shrink: 0;
+  position: relative;
+}
+
+.v2-sq .top-bar {
+  background: var(--ink);
+  padding: 14px 28px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.v2-sq .top-bar .tag {
+  font-family: 'Lora', serif;
+  font-size: 16px;
+  color: #ffffff;
+  letter-spacing: 0.1em;
+}
+
+.v2-sq .top-bar .num {
+  font-family: 'Lora', serif;
+  font-size: 16px;
+  color: rgba(255,255,255,0.3);
+  letter-spacing: 0.05em;
+}
+
+.v2-sq .mid {
+  padding: 24px 28px;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 12px;
+}
+
+.v2-sq .big {
+  font-family: 'Lora', serif;
+  font-size: 56px;
+  line-height: 1.05;
+  color: var(--ink);
+  letter-spacing: -0.01em;
+}
+
+.v2-sq .big .outline {
+  -webkit-text-stroke: 3px var(--ink);
+  color: transparent;
+}
+
+.v2-sq .stat-row {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+}
+
+.v2-sq .stat {
+  background: var(--ink);
+  color: #ffffff;
+  font-family: 'Inter', sans-serif;
+  font-size: 15px;
+  font-weight: 700;
+  padding: 5px 12px;
+  letter-spacing: 0.02em;
+}
+
+.v2-sq .stat-desc {
+  font-family: 'Inter', sans-serif;
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--ink);
+  line-height: 1.3;
+}
+
+.v2-sq .bottom-bar {
+  background: var(--ink);
+  padding: 16px 28px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.v2-sq .bottom-bar .cta {
+  font-family: 'Lora', serif;
+  font-size: 22px;
+  color: #ffffff;
+  letter-spacing: 0.08em;
+}
+
+.v2-sq .bottom-bar .price {
+  font-family: 'Lora', serif;
+  font-size: 22px;
+  color: rgba(255,255,255,0.5);
+  letter-spacing: 0.05em;
+}
+
+/* Story v2 */
+.v2-st {
+  width: 280px;
+  height: 498px;
+  background: var(--paper2);
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  flex-shrink: 0;
+}
+
+.v2-st .top-bar {
+  background: var(--ink);
+  padding: 12px 20px;
+  display: flex;
+  justify-content: space-between;
+}
+
+.v2-st .top-bar .tag {
+  font-family: 'Lora', serif;
+  font-size: 14px;
+  color: #ffffff;
+  letter-spacing: 0.1em;
+}
+
+.v2-st .mid {
+  padding: 20px 20px;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 14px;
+}
+
+.v2-st .big {
+  font-family: 'Lora', serif;
+  font-size: 40px;
+  line-height: 1.05;
+  color: var(--ink);
+}
+
+.v2-st .big .outline {
+  -webkit-text-stroke: 2px var(--ink);
+  color: transparent;
+}
+
+.v2-st .stat-row {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+.v2-st .stat {
+  background: var(--ink);
+  color: #ffffff;
+  font-family: 'Inter', sans-serif;
+  font-size: 13px;
+  font-weight: 700;
+  padding: 4px 9px;
+  letter-spacing: 0.02em;
+  white-space: nowrap;
+}
+
+.v2-st .stat-desc {
+  font-family: 'Inter', sans-serif;
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--ink);
+  line-height: 1.3;
+}
+
+.v2-st .bottom-bar {
+  background: var(--ink);
+  padding: 14px 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.v2-st .bottom-bar .cta {
+  font-family: 'Lora', serif;
+  font-size: 18px;
+  color: #ffffff;
+  letter-spacing: 0.08em;
+}
+
+.v2-st .bottom-bar .price {
+  font-family: 'Lora', serif;
+  font-size: 18px;
+  color: rgba(255,255,255,0.4);
+}
+
+
+/* ================================================================
+   WARIACJA 3 — LUDZKA / INSTAGRAMOWA
+   Ciepłe tło, odręczny tekst, jak post od prawdziwej osoby.
+================================================================ */
+
+.v3-sq {
+  width: 500px;
+  height: 500px;
+  background: var(--paper2);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 44px;
+  flex-shrink: 0;
+  position: relative;
+  overflow: hidden;
+}
+
+/* Ruled lines */
+.v3-sq::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background-image: repeating-linear-gradient(
+    to bottom,
+    transparent 0px,
+    transparent calc(var(--line-h) - 1px),
+    var(--rule) calc(var(--line-h) - 1px),
+    var(--rule) var(--line-h)
+  );
+  background-size: 100% var(--line-h);
+  pointer-events: none;
+}
+
+.v3-sq .avatar-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  position: relative;
+}
+
+.v3-sq .avatar {
+  width: 40px;
+  height: 40px;
+  background: var(--red);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 18px;
+  flex-shrink: 0;
+}
+
+.v3-sq .handle {
+  font-family: 'Inter', sans-serif;
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--ink);
+}
+
+.v3-sq .handle span {
+  display: block;
+  font-weight: 400;
+  font-size: 11px;
+  color: #9A8F82;
+}
+
+.v3-sq .body {
+  position: relative;
+}
+
+.v3-sq .handwritten {
+  font-family: 'Kalam', cursive;
+  font-size: 28px;
+  font-weight: 700;
+  color: var(--ink);
+  line-height: 1.3;
+  margin-bottom: 16px;
+}
+
+.v3-sq .handwritten .underline {
+  border-bottom: 2px solid var(--red);
+  padding-bottom: 1px;
+}
+
+.v3-sq .tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.v3-sq .tag {
+  font-family: 'Inter', sans-serif;
+  font-size: 12px;
+  color: var(--red);
+}
+
+.v3-sq .bottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: relative;
+}
+
+.v3-sq .cta {
+  background: var(--ink);
+  color: #ffffff;
+  font-family: 'Inter', sans-serif;
+  font-size: 13px;
+  font-weight: 700;
+  padding: 11px 22px;
+  border-radius: 2px;
+}
+
+.v3-sq .price-note {
+  font-family: 'Kalam', cursive;
+  font-size: 18px;
+  color: #9A8F82;
+}
+
+/* Story v3 */
+.v3-st {
+  width: 280px;
+  height: 498px;
+  background: var(--paper2);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 44px 28px 36px;
+  flex-shrink: 0;
+  position: relative;
+  overflow: hidden;
+}
+
+.v3-st::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background-image: repeating-linear-gradient(
+    to bottom,
+    transparent 0px,
+    transparent calc(var(--line-h) - 1px),
+    var(--rule) calc(var(--line-h) - 1px),
+    var(--rule) var(--line-h)
+  );
+  background-size: 100% var(--line-h);
+  pointer-events: none;
+}
+
+.v3-st .avatar-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  position: relative;
+}
+
+.v3-st .avatar {
+  width: 36px;
+  height: 36px;
+  background: var(--red);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 16px;
+  flex-shrink: 0;
+}
+
+.v3-st .handle {
+  font-family: 'Inter', sans-serif;
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--ink);
+}
+
+.v3-st .handle span {
+  display: block;
+  font-weight: 400;
+  font-size: 10px;
+  color: #9A8F82;
+}
+
+.v3-st .body { position: relative; }
+
+.v3-st .handwritten {
+  font-family: 'Kalam', cursive;
+  font-size: 20px;
+  font-weight: 700;
+  color: var(--ink);
+  line-height: 1.25;
+  margin-bottom: 14px;
+}
+
+.v3-st .handwritten .underline {
+  border-bottom: 2px solid var(--red);
+  padding-bottom: 1px;
+}
+
+.v3-st .tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+}
+
+.v3-st .tag {
+  font-family: 'Inter', sans-serif;
+  font-size: 11px;
+  color: var(--red);
+}
+
+.v3-st .cta {
+  background: var(--ink);
+  color: #ffffff;
+  font-family: 'Inter', sans-serif;
+  font-size: 14px;
+  font-weight: 700;
+  padding: 13px;
+  border-radius: 2px;
+  text-align: center;
+  position: relative;
+}
+
+.v3-st .price-note {
+  font-family: 'Kalam', cursive;
+  font-size: 16px;
+  color: #9A8F82;
+  text-align: center;
+  position: relative;
+}
+</style>
+</head>
+<body>
+
+<!-- ====== WARIACJA 1 — MINIMALISTYCZNA ====== -->
+<div>
+  <p class="section-title">Wariacja 1 — Minimalistyczna · biała · sama typografia</p>
+  <div class="ad-group">
+
+    <div>
+      <p class="ad-label">1:1 Feed</p>
+      <div class="v1-sq">
+        <div class="top-line"></div>
+        <div class="main-text">
+          4 godziny<br>na plan<br>wynikowy.<br><span class="red">Nigdy więcej.</span>
+        </div>
+        <div class="bottom">
+          <p class="sub">AI napisze Twoje dokumenty szkolne. W 15 minut. Naprawdę.</p>
+          <div class="cta-block">
+            <div class="cta">Chcę to mieć</div>
+            <p class="price">57 PLN · PDF</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div>
+      <p class="ad-label">9:16 Story</p>
+      <div class="v1-st">
+        <div class="top-line"></div>
+        <div class="main-text">
+          4 godziny<br>na plan<br>wynikowy.<br><span class="red">Nigdy więcej.</span>
+        </div>
+        <p class="sub">AI napisze Twoje dokumenty szkolne. W 15 minut. Naprawdę.</p>
+        <div>
+          <div class="cta">Chcę to mieć →</div>
+          <p class="price">57 PLN · dostęp natychmiastowy</p>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<!-- ====== WARIACJA 2 — ŻÓŁTO-CZARNA ====== -->
+<div>
+  <p class="section-title">Wariacja 2 — Papier + ciemne pasy · konkretna</p>
+  <div class="ad-group">
+
+    <div>
+      <p class="ad-label">1:1 Feed</p>
+      <div class="v2-sq">
+        <div class="top-bar">
+          <span class="tag">Dla nauczycieli</span>
+          <span class="num">57 PLN · PDF</span>
+        </div>
+        <div class="mid" style="gap:8px;">
+          <div class="big">Nauczycielu,<br>AI napisze<br>Twoje dokumenty.</div>
+          <div class="stat-row">
+            <div class="stat">✓</div>
+            <p class="stat-desc">Plan wynikowy — gotowy w 15 minut</p>
+          </div>
+          <div class="stat-row">
+            <div class="stat">✓</div>
+            <p class="stat-desc">IPET — bez siedzenia do nocy</p>
+          </div>
+          <div class="stat-row">
+            <div class="stat">✓</div>
+            <p class="stat-desc">Sprawozdanie — 10 minut zamiast 2 godzin</p>
+          </div>
+          <p style="font-family:'Inter',sans-serif;font-size:12px;color:var(--ink);opacity:0.6;"></p>
+        </div>
+        <div class="bottom-bar">
+          <span class="cta">Zobacz jak to działa →</span>
+        </div>
+      </div>
+    </div>
+
+    <div>
+      <p class="ad-label">9:16 Story</p>
+      <div class="v2-st">
+        <div class="top-bar">
+          <span class="tag">Dla nauczycieli</span>
+        </div>
+        <div class="mid">
+          <div class="big">Nauczycielu,<br>AI napisze<br>Twoje<br>dokumenty.</div>
+          <div class="stat-row">
+            <div class="stat">✓</div>
+            <p class="stat-desc">Plan wynikowy — gotowy w 15 minut</p>
+          </div>
+          <div class="stat-row">
+            <div class="stat">✓</div>
+            <p class="stat-desc">IPET — bez siedzenia do nocy</p>
+          </div>
+          <div class="stat-row">
+            <div class="stat">✓</div>
+            <p class="stat-desc">Sprawozdanie — 10 minut zamiast 2 godzin</p>
+          </div>
+        </div>
+        <div class="bottom-bar">
+          <span class="cta">Zobacz jak →</span>
+          <span class="price">57 PLN</span>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<!-- ====== WARIACJA 3 — LUDZKA / INSTAGRAMOWA ====== -->
+<div>
+  <p class="section-title">Wariacja 3 — Ludzka · ciepła · jak post od znajomej nauczycielki</p>
+  <div class="ad-group">
+
+    <div>
+      <p class="ad-label">1:1 Feed</p>
+      <div class="v3-sq">
+        <div class="avatar-row">
+          <div class="avatar" style="font-family:Inter,sans-serif;font-size:13px;font-weight:800;color:#fff;letter-spacing:0.02em;">AK</div>
+          <div class="handle">Anna Kowalska<span>Nauczyciel</span></div>
+        </div>
+        <div class="body">
+          <p class="handwritten">
+            Napisałam plan wynikowy<br>w <span class="underline">18 minut</span>.<br><br>
+            Wcześniej zajmowało mi<br>to cały weekend.<br><br>
+            Jeśli wciąż siedzisz do nocy<br>nad dokumentami — przeczytaj to.
+          </p>
+        </div>
+        <div class="bottom">
+          <div class="cta">Chcę to mieć</div>
+          <p class="price-note">57 PLN · PDF</p>
+        </div>
+      </div>
+    </div>
+
+    <div>
+      <p class="ad-label">9:16 Story</p>
+      <div class="v3-st">
+        <div class="avatar-row">
+          <div class="avatar" style="font-family:Inter,sans-serif;font-size:13px;font-weight:800;color:#fff;letter-spacing:0.02em;">AK</div>
+          <div class="handle">Anna Kowalska<span>Nauczyciel</span></div>
+        </div>
+        <div class="body">
+          <p class="handwritten">
+            Plan wynikowy<br>w <span class="underline">18 minut</span>.<br><br>
+            Wcześniej cały<br>weekend.<br><br>
+            Jeśli siedzisz do nocy<br><span style="white-space:nowrap">nad dokumentami — przeczytaj to.</span>
+          </p>
+        </div>
+        <div class="cta">Chcę to mieć →</div>
+        <p class="price-note">57 PLN · dostęp natychmiastowy</p>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+</body>
+</html>
