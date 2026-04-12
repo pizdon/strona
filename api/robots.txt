@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /api/
+Disallow: /dziekujemy
+
+Sitemap: https://edukatorebook.pl/sitemap.xml
